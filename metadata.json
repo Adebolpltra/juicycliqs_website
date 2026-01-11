@@ -1,0 +1,7 @@
+{
+  "name": "JuicyCliqs - Professional Media",
+  "description": "A premium, cinematic photography and videography portfolio and booking platform for high-end clients.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
